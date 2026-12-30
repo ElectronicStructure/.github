@@ -8,7 +8,6 @@ software through human–AI collaboration.
 
 - Electronic structure theory
 - First-principles calculations
-- All-electron methods
 - Localized basis sets
 - Numerical accuracy and reproducibility
 - Interoperability across electronic structure codes
